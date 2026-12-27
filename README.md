@@ -189,6 +189,6 @@ Supabase · Vercel.
 - [`docs/user-interview-guide.md`](docs/user-interview-guide.md) — interview questions + a notes-synthesis template.
 - [`docs/metrics.md`](docs/metrics.md) — North Star, funnel, guardrails, mapped to the exact PostHog events in code.
 - [`docs/ab-test-plan.md`](docs/ab-test-plan.md) — the `onboarding_variant` A/B test plan.
-- [`docs/case-study.md`](docs/case-study.md) — portfolio write-up (with `[TODO: real number]` placeholders for anything that needs real usage data).
+- [`docs/case-study.md`](docs/case-study.md) — portfolio write-up, including what I haven't tested with real users yet.
 
 See also [`DECISIONS.md`](DECISIONS.md) for a running log of build decisions and why.

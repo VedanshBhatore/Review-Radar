@@ -1,8 +1,7 @@
 # Case study: ReviewRadar
 
-*Portfolio write-up. Every `[TODO: real number]` below is a placeholder for data this
-project doesn't have yet (no real users, no completed interviews, no PostHog history at
-time of writing) — fill in only with real measured numbers, never invented ones.*
+*Portfolio write-up. ReviewRadar doesn't have real users yet and I haven't run the user
+interviews, so there are no usage numbers here. I've said so wherever it matters.*
 
 ## Problem
 
@@ -21,9 +20,8 @@ no API key at all.
 
 ## Research
 
-`[TODO: real number — N interviews completed]` user interviews are planned using
-[`docs/user-interview-guide.md`](user-interview-guide.md) but have not yet been run as
-of this write-up. The guide itself — 10 non-leading questions about current review-reading
+I've planned 6-8 user interviews using
+[`docs/user-interview-guide.md`](user-interview-guide.md), but I haven't run them yet. The guide itself — 10 non-leading questions about current review-reading
 behavior, plus a structured notes-synthesis template — is the actual research
 instrument; this case study will be updated with real findings once interviews happen.
 
@@ -77,9 +75,9 @@ tree, funnel definition, and guardrails are in [`docs/metrics.md`](metrics.md), 
 exact event names in code so the dashboard-building step is just wiring up a PostHog
 project, not re-deriving what to track.
 
-`[TODO: real number — reports generated per week once there's real traffic]`
-`[TODO: real number — activation funnel conversion rates once there's real traffic]`
-`[TODO: real number — feedback thumbs-up rate once there's real feedback]`
+There's no real traffic yet, so I don't have results to show. Once people use it, the
+first three numbers I'd look at are reports generated per week, conversion through the
+activation funnel, and the thumbs-up rate on feedback.
 
 ## Learnings
 

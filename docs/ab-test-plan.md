@@ -57,8 +57,8 @@ Where `p1` is the control baseline conversion rate, `p2 = p1 + MDE` is the expec
 in the test arm (MDE = minimum detectable effect you care about), `z_α/2 = 1.96` for a
 95% confidence two-tailed test, and `z_β = 0.84` for 80% power.
 
-**Worked example** (replace `p1` with the real baseline once you have one —
-`[TODO: real baseline activation rate from PostHog]`):
+**Worked example** (`p1` is an assumption here; swap in the real activation rate from
+PostHog once there is one):
 
 - Assume `p1 = 0.30` (30% of landing visitors start an analysis today — a placeholder,
   not a measured number).
@@ -91,7 +91,7 @@ Fill in after the test concludes (sample size AND 2-week minimum both met):
 ## onboarding_variant — results, [date range]
 
 - Landing views: control [n], test [n]
-- Activation rate: control [X]%, test [Y]% (lift: [Z]pp, p-value: [TODO])
+- Activation rate: control [X]%, test [Y]% (lift: [Z]pp, p-value: [p])
 - Full-funnel conversion (landing -> analysis_completed): control [X]%, test [Y]%
 - Guardrails: analysis_failed rate control [X]% vs test [Y]%; feedback thumbs-up rate
   control [X]% vs test [Y]%
@@ -99,4 +99,4 @@ Fill in after the test concludes (sample size AND 2-week minimum both met):
 - Notes / confounds observed:
 ```
 
-[TODO: real numbers once the experiment has run — never fill this template with invented data.]
+The experiment hasn't run yet, so this template is empty on purpose.

@@ -97,5 +97,5 @@ Roll up across all notes docs and look for:
   dig into whether it's a tooling gap, a trust gap, or genuinely not valuable to them).
 
 Feed the rollup into [`docs/case-study.md`](case-study.md)'s Research/Insight sections —
-with real quotes, not paraphrases, and leave `[TODO: real number]` wherever a claim needs
-a number the interviews didn't actually produce.
+with real quotes, not paraphrases, and say so plainly wherever a claim needs a number the
+interviews didn't actually produce.
